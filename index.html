@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>☕ Kohvi Armastajate Klubi</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <h1 class="logo">☕ Kohvi Klubi</h1>
+            <ul class="nav-links">
+                <li><a href="#home">Avaleht</a></li>
+                <li><a href="#coffees">Kohviliigid</a></li>
+                <li><a href="#tips">Nõuanded</a></li>
+                <li><a href="#contact">Kontakt</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h2>Tere tulemast kohvi maailma! ☕</h2>
+                    <p>Avasta parimaid kohvikohti ja kohvi variatsioonide saladusi</p>
+                    <p class="hero-subtitle">Kohvi on maailma teine kõige populaarsem jook - ainult vesi juuakse enam. Üle 2 miljardi tassi päevas!</p>
+                    <button class="btn" onclick="randomCoffee()">Juhuslik kohvi soovitus</button>
+                </div>
+                <div class="hero-image">
+                    <img src="download.jpg" alt="Kohvi">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="interesting-facts">
+        <div class="container">
+            <h2>Teadmata faktid kohvi kohta 🧠</h2>
+            <div class="facts-grid">
+                <div class="fact-card">
+                    <div class="fact-icon">🌍</div>
+                    <h3>Päritolu</h3>
+                    <p>Kohvi pärineb Etioopial. Legend räägib lambakarjasest Kaldiust, kelle lambad hakkasid lehkival kohvi põõsast söömist äratult käituma.</p>
+                </div>
+                <div class="fact-card">
+                    <div class="fact-icon">⚡</div>
+                    <h3>Kofeiini tõsiasjad</h3>
+                    <p>Keskmine tassi kohvi sisaldab 95mg kofeiini. Vähem kui võiks arvata! Tee on kohviga võrdselt kofeiini. Šokolaad on kõige vähem.</p>
+                </div>
+                <div class="fact-card">
+                    <div class="fact-icon">💰</div>
+                    <h3>Teise suurusega kaubandus</h3>
+                    <p>Kohvi on maailma teise suurusega kaubanduskaup pärast naftat. Aastas müüakse umbes 2 trillionit tassi kohvi!</p>
+                </div>
+                <div class="fact-card">
+                    <div class="fact-icon">🏆</div>
+                    <h3>Suurimad tarbijarid</h3>
+                    <p>Soome joodab kõige enam kohvi per capita - umbes 12kg aastas! Järgnevad Itaalia ja Norra.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="coffees" class="coffees">
+        <div class="container">
+            <h2>Populaarsed kohviliigid</h2>
+            <div class="coffee-grid">
+                <div class="coffee-card">
+                    <div class="coffee-image">
+                        <img src="what-is-espresso-765702-hero-03_cropped-ffbc0c7cf45a46ff846843040c8f370c.jpg" alt="Espresso">
+                        <span class="badge">🔥 Tugev</span>
+                    </div>
+                    <div class="coffee-content">
+                        <h3>Espresso</h3>
+                        <p>Tugev ja intensiivne, täis maitse ja aroomi. Klassikaline itaaliapärane kohvijook, mille aluseks on kuumast ja rõhust valmistatud väike tass. Ideaalne kogenud kohvi armastajatele.</p>
+                        <p class="coffee-origin">📍 Itaalia</p>
+                        <span class="taste">Tugevus: ★★★★★</span>
+                    </div>
+                </div>
+                <div class="coffee-card">
+                    <div class="coffee-image">
+                        <img src="8624835-how-to-make-a-cappuccino-beauty-4x3-0301-13d55eaad60b42058f24369c292d4ccb.jpg" alt="Cappuccino">
+                        <span class="badge">☁️ Vaht</span>
+                    </div>
+                    <div class="coffee-content">
+                        <h3>Cappuccino</h3>
+                        <p>Espresso, kuuma piima ja vaht - täiuslik kombinatsioon. Klassikaline Itaaliast pärit jook, kuhu kuulub võrdne osa espressot, kuumapiima ja vahtunud piima. Hommikujook itaallastele.</p>
+                        <p class="coffee-origin">📍 Itaalia</p>
+                        <span class="taste">Tugevus: ★★★☆☆</span>
+                    </div>
+                </div>
+                <div class="coffee-card">
+                    <div class="coffee-image">
+                        <img src="Latte_0_7-1024x683.jpg" alt="Latte">
+                        <span class="badge">🥛 Pehme</span>
+                    </div>
+                    <div class="coffee-content">
+                        <h3>Latte</h3>
+                        <p>Pehme ja kremikas, ideaalne algajatele. Piima mahlakohvi, kus on üks osa espressot ja kolm osa kuumapiima. Latte art on kuulus selle joogiga seotud terapiad ja mustrid.</p>
+                        <p class="coffee-origin">📍 Ameerika/Itaalia</p>
+                        <span class="taste">Tugevus: ★★☆☆☆</span>
+                    </div>
+                </div>
+                <div class="coffee-card">
+                    <div class="coffee-image">
+                        <img src="amerikanoio.webp" alt="Americano">
+                        <span class="badge">💧 Lihtne</span>
+                    </div>
+                    <div class="coffee-content">
+                        <h3>Americano</h3>
+                        <p>Espresso koos kuuma veega - lihtne ja efektsel. Selle joogiga on seotud teine maailmasõda. Ameerika sõdurid segasid espresso hetkeks kuumaveega, et see kauem kestaks.</p>
+                        <p class="coffee-origin">📍 USA/Itaalia</p>
+                        <span class="taste">Tugevus: ★★★★☆</span>
+                    </div>
+                </div>
+                <div class="coffee-card">
+                    <div class="coffee-image">
+                        <img src="Macchiato-4cea4fd.png" alt="Macchiato">
+                        <span class="badge">✨ Elegantne</span>
+                    </div>
+                    <div class="coffee-content">
+                        <h3>Macchiato</h3>
+                        <p>Espresso, millele lisatud veidi vahtunud piima. Macchiato tähendab itaalia keeles "märgitud", sest vaahtunud piim märgib espresso pinnale. Vahepealtseid kohvi ja piima vahel.</p>
+                        <p class="coffee-origin">📍 Itaalia</p>
+                        <span class="taste">Tugevus: ★★★★☆</span>
+                    </div>
+                </div>
+                <div class="coffee-card">
+                    <div class="coffee-image">
+                        <img src="download.jpg" alt="Mocha">
+                        <span class="badge">🍫 Magus</span>
+                    </div>
+                    <div class="coffee-content">
+                        <h3>Mocha</h3>
+                        <p>Kohvi ja šokolaadi ilus segu. Mocha sisaldab espressot, kuumast piima ja šokolaadi siruppi. Täiuslik jook neile, kes ei otsusta cappuccinon ja hot chocolaate vahel.</p>
+                        <p class="coffee-origin">📍 USA/Jemen</p>
+                        <span class="taste">Tugevus: ★★★☆☆</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="tips" class="tips">
+        <div class="container">
+            <h2>Nõuanded kohvi valmistamiseks</h2>
+            <div class="tips-content">
+                <div class="tip">
+                    <h3>1. Kasuta värskelt röstitud ubesid</h3>
+                    <p>Parim maitse tuleb värsketest ubedest, mis on röstitud 1-2 nädalat tagasi.</p>
+                </div>
+                <div class="tip">
+                    <h3>2. Jahvata ubed viimase hetkeni</h3>
+                    <p>Jahvata ubed alles vahetult enne valmistamist, et säilitada aroom.</p>
+                </div>
+                <div class="tip">
+                    <h3>3. Kasuta õige temperatuuriga vett</h3>
+                    <p>Ideaalne temperatuur on 90-96°C. Liiga kuum teeb kohvi kitkeks.</p>
+                </div>
+                <div class="tip">
+                    <h3>4. Puhasta seadmeid regulaarselt</h3>
+                    <p>Puhas aparatuur annab parema maitse ja pikemad teenustaastad.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Kontakteeri meid</h2>
+            <form onsubmit="handleSubmit(event)">
+                <input type="text" placeholder="Sinu nimi" required>
+                <input type="email" placeholder="Sinu email" required>
+                <textarea placeholder="Sinu küsimus või sõnum kohvi kohta" required></textarea>
+                <button type="submit" class="btn">Saada</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Kohvi Armastajate Klubi. Naudi iga tassi! ☕</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
